@@ -5,7 +5,8 @@
 - 📫 How to reach me:
   - BSKY: [@grumpymaark.bsky.social](https://bsky.app/profile/grumpymaark.bsky.social)
   - LinkedIn: [Marc Massa Capó](https://www.linkedin.com/in/marc-massa-capo)
-
+- Help me keeping my projects up-to-date!:
+  - Ko-fi: [Marc Massa - Ko-fi](https://ko-fi.com/marcmassa)
 
 
 <!---
