@@ -6,13 +6,18 @@
   </picture>
 </p>
 
-# Marc Massa Capó
+<h1><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/about-light.svg"><img src="assets/github/editorial/about-light.svg" alt="About Marc Massa Capó" width="100%"></picture></h1>
 
 Senior AI Automation Engineer working at the intersection of **agent engineering, evaluation and platform engineering**. I build agent systems that can be trusted to ship, bringing my background in DevOps and cloud infrastructure to reliable AI-assisted delivery.
 
-[Portfolio](https://marcmassa.dev) · [LinkedIn](https://www.linkedin.com/in/marc-massa-capo) · [Bluesky](https://bsky.app/profile/grumpymaark.bsky.social) · [Ko-fi](https://ko-fi.com/marcmassa)
+<p align="center">
+  <a href="https://marcmassa.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/portfolio-light.svg"><img src="assets/github/editorial/portfolio-light.svg" alt="Portfolio" width="142"></picture></a>
+  <a href="https://www.linkedin.com/in/marc-massa-capo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/linkedin-light.svg"><img src="assets/github/editorial/linkedin-light.svg" alt="LinkedIn" width="144"></picture></a>
+  <a href="https://bsky.app/profile/grumpymaark.bsky.social"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/bluesky-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/bluesky-light.svg"><img src="assets/github/editorial/bluesky-light.svg" alt="Bluesky" width="137"></picture></a>
+  <a href="https://ko-fi.com/marcmassa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/kofi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/kofi-light.svg"><img src="assets/github/editorial/kofi-light.svg" alt="Ko-fi" width="108"></picture></a>
+</p>
 
-## Selected work
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/work-light.svg"><img src="assets/github/editorial/work-light.svg" alt="Selected work" width="100%"></picture></h2>
 
 <table>
   <tbody>
@@ -25,8 +30,9 @@ Senior AI Automation Engineer working at the intersection of **agent engineering
             <img src="assets/github/project-flow-light.png" alt="SMFF — Small Modular Factory Framework project poster" width="100%">
           </picture>
         </a>
-        <br><strong><a href="https://github.com/marcmassa/harness-sdd-template">SMFF — Small Modular Factory Framework</a></strong>
+        <br><strong>SMFF — Small Modular Factory Framework</strong>
         <br>Spec-driven delivery and agent workflow checks.
+        <br><a href="https://github.com/marcmassa/harness-sdd-template"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/source-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/source-light.svg"><img src="assets/github/editorial/source-light.svg" alt="Source on GitHub: SMFF — Small Modular Factory Framework" width="155"></picture></a>
       </td>
       <td width="50%" valign="top">
         <a href="https://github.com/marcmassa/harness-manager">
@@ -36,8 +42,9 @@ Senior AI Automation Engineer working at the intersection of **agent engineering
             <img src="assets/github/project-graph-light.png" alt="Harness Dashboard project poster" width="100%">
           </picture>
         </a>
-        <br><strong><a href="https://github.com/marcmassa/harness-manager">Harness Dashboard</a></strong>
+        <br><strong>Harness Dashboard</strong>
         <br>Developer tooling for understanding agent architecture and specifications.
+        <br><a href="https://github.com/marcmassa/harness-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/source-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/source-light.svg"><img src="assets/github/editorial/source-light.svg" alt="Source on GitHub: Harness Dashboard" width="155"></picture></a>
       </td>
     </tr>
     <tr>
@@ -49,8 +56,9 @@ Senior AI Automation Engineer working at the intersection of **agent engineering
             <img src="assets/github/project-map-light.png" alt="Proxffic project poster" width="100%">
           </picture>
         </a>
-        <br><strong><a href="https://github.com/marcmassa/proxffic">Proxffic</a></strong>
+        <br><strong>Proxffic</strong>
         <br>Smart-city mobility simulation prototype.
+        <br><a href="https://github.com/marcmassa/proxffic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/source-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/source-light.svg"><img src="assets/github/editorial/source-light.svg" alt="Source on GitHub: Proxffic" width="155"></picture></a>
       </td>
       <td width="50%" valign="top">
         <a href="https://github.com/marcmassa/kiro-task-manager">
@@ -60,16 +68,17 @@ Senior AI Automation Engineer working at the intersection of **agent engineering
             <img src="assets/github/project-board-light.png" alt="Kiro Task Manager project poster" width="100%">
           </picture>
         </a>
-        <br><strong><a href="https://github.com/marcmassa/kiro-task-manager">Kiro Task Manager</a></strong>
+        <br><strong>Kiro Task Manager</strong>
         <br>Agent-assisted task management with human review.
+        <br><a href="https://github.com/marcmassa/kiro-task-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/source-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/source-light.svg"><img src="assets/github/editorial/source-light.svg" alt="Source on GitHub: Kiro Task Manager" width="155"></picture></a>
       </td>
     </tr>
   </tbody>
 </table>
 
-[Browse all public repositories →](https://github.com/marcmassa?tab=repositories)
+<p align="center"><a href="https://github.com/marcmassa?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/repos-light.svg"><img src="assets/github/editorial/repos-light.svg" alt="Browse all public repositories" width="235"></picture></a></p>
 
-## Contributions
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/contributions-light.svg"><img src="assets/github/editorial/contributions-light.svg" alt="Contributions" width="100%"></picture></h2>
 
 <a href="https://github.com/marcmassa?tab=overview">
   <picture>
@@ -79,9 +88,11 @@ Senior AI Automation Engineer working at the intersection of **agent engineering
   </picture>
 </a>
 
-A dated snapshot of the publicly visible activity calendar, including anonymized activity if enabled in GitHub settings. [See the live GitHub contribution calendar →](https://github.com/marcmassa?tab=overview)
+A dated snapshot of the publicly visible activity calendar, including anonymized activity if enabled in GitHub settings.
 
-## Current focus
+<p align="center"><a href="https://github.com/marcmassa?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/calendar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/calendar-light.svg"><img src="assets/github/editorial/calendar-light.svg" alt="See the live GitHub contribution calendar" width="205"></picture></a></p>
+
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/focus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/focus-light.svg"><img src="assets/github/editorial/focus-light.svg" alt="Current focus" width="100%"></picture></h2>
 
 - Agent harnesses, context engineering and tool orchestration.
 - Evaluation, observability and reliable software delivery.
