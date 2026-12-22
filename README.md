@@ -1,15 +1,32 @@
-- 👋 Hi, I’m @marcmassa
-- 👀 I’m interested in platform engineering, DevOps, ML & AI and SRE
-- 🌱 I’m currently learning deeper on kubernetes administration, CI/CD and so on
-- 💞️ I’m looking to collaborate on small projects where I can prove myself and learn from other collaborators
-- 📫 How to reach me:
-  - BSKY: [@grumpymaark.bsky.social](https://bsky.app/profile/grumpymaark.bsky.social)
-  - LinkedIn: [Marc Massa Capó](https://www.linkedin.com/in/marc-massa-capo)
-- Help me keeping my projects up-to-date!:
-  - Ko-fi: [Marc Massa - Ko-fi](https://ko-fi.com/marcmassa)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github/banner-editorial-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/github/banner-editorial-light.png">
+    <img alt="Marc Massa Capó — Senior AI Automation Engineer, Palma de Mallorca" src="assets/github/banner-editorial-light.png">
+  </picture>
+</p>
 
+# Marc Massa Capó
 
-<!---
-marcmassa/marcmassa is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Senior AI Automation Engineer working at the intersection of **agent engineering, evaluation and platform engineering**. I build agent systems that can be trusted to ship, bringing my background in DevOps and cloud infrastructure to reliable AI-assisted delivery.
+
+[Portfolio](https://marcmassa.dev) · [LinkedIn](https://www.linkedin.com/in/marc-massa-capo) · [Bluesky](https://bsky.app/profile/grumpymaark.bsky.social) · [Ko-fi](https://ko-fi.com/marcmassa)
+
+## Selected work
+
+| Project | Focus |
+| --- | --- |
+| [SMFF — Small Modular Factory Framework](https://github.com/marcmassa/harness-sdd-template) | Spec-driven delivery and agent workflow checks. |
+| [Harness Dashboard](https://github.com/marcmassa/harness-manager) | Developer tooling for understanding agent architecture and specifications. |
+| [Proxffic](https://github.com/marcmassa/proxffic) | Smart-city mobility simulation prototype. |
+| [Kiro Task Manager](https://github.com/marcmassa/kiro-task-manager) | Agent-assisted task management with human review. |
+
+## Current focus
+
+- Agent harnesses, context engineering and tool orchestration.
+- Evaluation, observability and reliable software delivery.
+- Platform engineering and DevSecOps.
+
+Open to technical conversations and collaboration on agent systems, developer tooling and open-source projects.
+
+<!-- This README appears on the public marcmassa/marcmassa GitHub profile. -->
