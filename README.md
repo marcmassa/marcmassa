@@ -6,7 +6,9 @@
   </picture>
 </p>
 
-<h1><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/about-light.svg"><img src="assets/github/editorial/about-light.svg" alt="About Marc Massa Capó" width="100%"></picture></h1>
+# Marc Massa Capó
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/rule-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/rule-light.svg"><img src="assets/github/editorial/rule-light.svg" alt="" width="100%"></picture>
 
 Senior AI Automation Engineer working at the intersection of **agent engineering, evaluation and platform engineering**. I build agent systems that can be trusted to ship, bringing my background in DevOps and cloud infrastructure to reliable AI-assisted delivery.
 
@@ -17,7 +19,9 @@ Senior AI Automation Engineer working at the intersection of **agent engineering
   <a href="https://ko-fi.com/marcmassa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/kofi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/kofi-light.svg"><img src="assets/github/editorial/kofi-light.svg" alt="Ko-fi" width="108"></picture></a>
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/work-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/work-light.svg"><img src="assets/github/editorial/work-light.svg" alt="Selected work" width="100%"></picture></h2>
+## Selected work
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/rule-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/rule-light.svg"><img src="assets/github/editorial/rule-light.svg" alt="" width="100%"></picture>
 
 <table>
   <tbody>
@@ -78,7 +82,9 @@ Senior AI Automation Engineer working at the intersection of **agent engineering
 
 <p align="center"><a href="https://github.com/marcmassa?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/repos-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/repos-light.svg"><img src="assets/github/editorial/repos-light.svg" alt="Browse all public repositories" width="235"></picture></a></p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/contributions-light.svg"><img src="assets/github/editorial/contributions-light.svg" alt="Contributions" width="100%"></picture></h2>
+## Contributions
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/rule-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/rule-light.svg"><img src="assets/github/editorial/rule-light.svg" alt="" width="100%"></picture>
 
 <a href="https://github.com/marcmassa?tab=overview">
   <picture>
@@ -92,7 +98,9 @@ A dated snapshot of the publicly visible activity calendar, including anonymized
 
 <p align="center"><a href="https://github.com/marcmassa?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/calendar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/calendar-light.svg"><img src="assets/github/editorial/calendar-light.svg" alt="See the live GitHub contribution calendar" width="205"></picture></a></p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/focus-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/focus-light.svg"><img src="assets/github/editorial/focus-light.svg" alt="Current focus" width="100%"></picture></h2>
+## Current focus
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/rule-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/rule-light.svg"><img src="assets/github/editorial/rule-light.svg" alt="" width="100%"></picture>
 
 - Agent harnesses, context engineering and tool orchestration.
 - Evaluation, observability and reliable software delivery.
