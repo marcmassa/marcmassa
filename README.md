@@ -19,6 +19,8 @@ Senior AI Automation Engineer working at the intersection of **agent engineering
   <a href="https://ko-fi.com/marcmassa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/kofi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/kofi-light.svg"><img src="assets/github/editorial/kofi-light.svg" alt="Ko-fi" width="108"></picture></a>
 </p>
 
+<p align="center"><a href="https://github.com/sponsors/marcmassa">Support my open-source work</a></p>
+
 ## Selected work
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/github/editorial/rule-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/github/editorial/rule-light.svg"><img src="assets/github/editorial/rule-light.svg" alt="" width="100%"></picture>
